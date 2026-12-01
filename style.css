@@ -1,0 +1,373 @@
+/* General settings */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #101522;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Navigation bar */
+
+.navbar {
+    background-color: #090d17;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: #e5a83b !important;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 10px;
+}
+
+.nav-link:hover {
+    color: #e5a83b !important;
+}
+
+/* Cinemora Website Logo */
+
+.logo {
+    width: 150px;
+    height: 65px;
+    object-fit: contain;
+}
+
+/* Navigation Brand */
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+/* Smaller Logo on Mobile */
+
+@media (max-width: 576px) {
+
+    .logo {
+        width: 120px;
+        height: 55px;
+    }
+
+}s
+
+
+/* Home page banner */
+
+.hero {
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+
+    background:
+        linear-gradient(90deg, #101522 10%, rgba(16, 21, 34, 0.85)),
+        url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1600")
+        center / cover no-repeat;
+}
+
+.hero h1 {
+    font-size: 55px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.hero-text {
+    max-width: 550px;
+    color: #d0d2d8;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.small-title {
+    color: #e5a83b;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* Other page headings */
+
+.page-heading {
+    background-color: #1b2435;
+    padding: 130px 0 45px;
+}
+
+.page-heading h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.page-heading p {
+    color: #c4c9d3;
+}
+
+
+/* Section headings */
+
+.section-heading {
+    border-left: 4px solid #e5a83b;
+    padding-left: 12px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+
+/* Category cards */
+
+.category-card {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    background-color: #1b2435;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.category-card i {
+    color: #e5a83b;
+    font-size: 35px;
+}
+
+.category-card:hover {
+    background-color: #29364d;
+    color: #e5a83b;
+}
+
+
+/* Movie cards */
+
+.movie-card {
+    background-color: #1b2435;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+}
+
+.movie-poster {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.movie-info {
+    padding: 15px;
+}
+
+.movie-info h5 {
+    font-weight: bold;
+}
+
+.movie-info p {
+    color: #c4c9d3;
+    font-size: 14px;
+}
+
+.movie-genre {
+    color: #e5a83b;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* Search and filter boxes */
+
+.form-control,
+.form-select {
+    background-color: #1b2435;
+    color: white;
+    border: 1px solid #46516a;
+    padding: 12px;
+}
+
+.form-control::placeholder {
+    color: #b9bfca;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #1b2435;
+    color: white;
+    border-color: #e5a83b;
+    box-shadow: none;
+}
+
+.form-select option {
+    background-color: #1b2435;
+    color: white;
+}
+
+
+/* Sign in form */
+
+.form-box {
+    max-width: 550px;
+    margin: auto;
+    background-color: #1b2435;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.form-label {
+    color: white;
+}
+
+
+/* About page */
+
+.info-box {
+    background-color: #1b2435;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.info-box h3 {
+    color: #e5a83b;
+    margin-top: 25px;
+}
+
+.info-box p,
+.info-box li {
+    color: #c4c9d3;
+    line-height: 1.8;
+}
+
+
+/* Help section */
+
+.accordion-item {
+    background-color: #1b2435;
+    color: white;
+}
+
+.accordion-button {
+    background-color: #1b2435;
+    color: white;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #29364d;
+    color: #e5a83b;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+
+/* Movie details popup */
+
+.modal-content {
+    background-color: #1b2435;
+    color: white;
+}
+
+.modal-header {
+    border-bottom: 1px solid #46516a;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #090d17;
+    color: #c4c9d3;
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+.footer h4 {
+    color: #e5a83b;
+    font-weight: bold;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+}
+
+.footer a:hover {
+    color: #e5a83b;
+}
+
+
+/* Empty message */
+
+.empty-message {
+    background-color: #1b2435;
+    padding: 25px;
+    border-radius: 10px;
+    color: #c4c9d3;
+    text-align: center;
+}
+
+
+/* Mobile and tablet layout */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 470px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-text {
+        margin: auto auto 20px;
+    }
+
+    .movie-poster {
+        height: 210px;
+    }
+
+    .page-heading h1 {
+        font-size: 34px;
+    }
+
+}
+
+
+/* Small mobile screens */
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .movie-poster {
+        height: 180px;
+    }
+
+    .form-box {
+        padding: 20px;
+    }
+
+}

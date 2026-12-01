@@ -1,0 +1,134 @@
+[
+    {
+        "id": 1,
+        "title": "The Last Journey",
+        "genre": "Action",
+        "type": "Film",
+        "year": 2025,
+        "duration": "1h 45min",
+        "description": "A brave explorer begins a dangerous journey to protect the people and place he calls home.",
+        "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=700",
+        "trailer": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+        "id": 2,
+        "title": "Laugh Out Loud",
+        "genre": "Comedy",
+        "type": "Film",
+        "year": 2024,
+        "duration": "1h 30min",
+        "description": "Two friends try to start a small business, but their plans lead to one funny problem after another.",
+        "image": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=700",
+        "trailer": ""
+    },
+    {
+        "id": 3,
+        "title": "Our Planet",
+        "genre": "Documentary",
+        "type": "Documentary",
+        "year": 2025,
+        "duration": "50 min",
+        "description": "Explore beautiful landscapes, wildlife and the importance of protecting the natural world.",
+        "image": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700",
+        "trailer": "https://www.w3schools.com/html/mov_bbb.mp4"
+    },
+    {
+        "id": 4,
+        "title": "The Power of Learning",
+        "genre": "Education",
+        "type": "Educational",
+        "year": 2025,
+        "duration": "40 min",
+        "description": "A short educational programme about curiosity, learning and building useful skills.",
+        "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700",
+        "trailer": ""
+    },
+    {
+        "id": 5,
+        "title": "Beyond the Mountains",
+        "genre": "Adventure",
+        "type": "Film",
+        "year": 2024,
+        "duration": "2h 05min",
+        "description": "A group of adventurers travel across mountains in search of a long-lost treasure.",
+        "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=700",
+        "trailer": ""
+    },
+    {
+        "id": 6,
+        "title": "A Mother's Love",
+        "genre": "Drama",
+        "type": "Film",
+        "year": 2023,
+        "duration": "1h 50min",
+        "description": "An emotional story about family, sacrifice, love and the challenges of everyday life.",
+        "image": "https://images.unsplash.com/photo-1511895426328-dc8714191300?w=700",
+        "trailer": ""
+    },
+    {
+        "id": 7,
+        "title": "City Warriors",
+        "genre": "Action",
+        "type": "Series",
+        "year": 2025,
+        "duration": "6 episodes",
+        "description": "A team of determined friends work together to protect their city from danger.",
+        "image": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=700",
+        "trailer": ""
+    },
+    {
+        "id": 8,
+        "title": "The Funny Neighbours",
+        "genre": "Comedy",
+        "type": "Series",
+        "year": 2024,
+        "duration": "8 episodes",
+        "description": "Neighbours become unexpected friends after a series of amusing misunderstandings.",
+        "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700",
+        "trailer": ""
+    },
+    {
+        "id": 9,
+        "title": "Ocean Secrets",
+        "genre": "Documentary",
+        "type": "Documentary",
+        "year": 2023,
+        "duration": "45 min",
+        "description": "Discover fascinating marine life and the mysteries hidden beneath the ocean surface.",
+        "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=700",
+        "trailer": ""
+    },
+    {
+        "id": 10,
+        "title": "Digital Future",
+        "genre": "Education",
+        "type": "Educational",
+        "year": 2025,
+        "duration": "35 min",
+        "description": "Learn how computers, technology and digital skills are changing the world around us.",
+        "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700",
+        "trailer": ""
+    },
+    {
+        "id": 11,
+        "title": "Lost in the Wilderness",
+        "genre": "Adventure",
+        "type": "Film",
+        "year": 2024,
+        "duration": "1h 40min",
+        "description": "Friends must use teamwork and courage to find their way home in a remote wilderness.",
+        "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=700",
+        "trailer": ""
+    },
+    {
+        "id": 12,
+        "title": "A New Beginning",
+        "genre": "Drama",
+        "type": "Film",
+        "year": 2025,
+        "duration": "1h 35min",
+        "description": "A young person faces difficult decisions while working towards a brighter future.",
+        "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=700",
+        "trailer": ""
+    }
+]
